@@ -16,7 +16,7 @@ en:{
  houseBody:"ATHENA is a Cairo house of bridal, engagement and evening couture. Every gown is chosen for its lace, its cut and its beadwork, and shown here as it is: crystal by crystal, flower by flower.",
  houseQuote:"A gown should feel inevitable, as if it had always been hers.",
  colEyebrow:"The Collections",colTitle:"Three moments, one house.",explore:"Explore",
- tiles:{wedding:["Wedding","Gowns for the day itself."],engagement:["Engagement","Soft colour, light silhouettes."],evening:["Evening","Colour, crystal and presence."],lace:["Lace","Our laces, near and far."],design:["Design","Silhouettes, sleeves and backs."]},
+ tiles:{wedding:["Wedding","Gowns for the day itself."],engagement:["Engagement","Colour, crystal and presence."],evening:["Evening","Short corset dresses."],lace:["Lace","Our laces, near and far."],design:["Design","Silhouettes, sleeves and backs."]},
  bridesEyebrow:"ATHENA brides",bridesTitle:"Worn, not just shown.",
  fabEyebrow:"Fabrics",fabTitle:"The cloth comes first.",
  fabBody:"We source duchess satin, silk chiffon, embroidered tulle and sequin tulle in small runs, each chosen for how it falls, how it catches the light and how it feels.",
@@ -26,8 +26,8 @@ en:{
  steps:[["Choose","Note the number of the gown you love: it appears on every gown."],["Message","Send it to us on WhatsApp with your date and any question."],["Meet","We reply personally and arrange your visit to the showroom."]],
  pages:{
   wedding:["The Collection","Wedding Dresses","Gowns for the day itself: lace, crystal and long, considered lines."],
-  engagement:["The Collection","Engagement Dresses","Soft colour and lighter silhouettes for the evening you say yes."],
-  evening:["The Collection","Evening Dresses","Colour, crystal and presence, from grand ball gowns to short corset pieces."],
+  engagement:["The Collection","Engagement Dresses","Colour, crystal and presence for the evening you say yes."],
+  evening:["The Collection","Evening Dresses","Short corset dresses in lace, sculpted for the evening."],
   lace:["The Lace Atelier","Lace","Eight laces, seen from a distance and up close. Tap a lace to look closer."],
   design:["Design your gown","Design","Choose a silhouette, a sleeve and a back, and we will bring them together."],
   appointments:["Appointments","Begin with a message.","A private visit to the showroom, arranged around you."]
@@ -54,7 +54,7 @@ ar:{
  houseBody:"أثينا دار قاهرية لأزياء الزفاف والخطوبة والسهرة. كل فستان يُختار لدانتيله وقصّته وتطريزه، ويُعرض هنا كما هو: حبة كريستال بعد حبة، ووردة بعد وردة.",
  houseQuote:"الفستان الحقيقي يبدو وكأنه خُلق لها منذ البداية.",
  colEyebrow:"المجموعات",colTitle:"ثلاث لحظات، ودار واحدة.",explore:"اكتشفي",
- tiles:{wedding:["الزفاف","فساتين لليوم الأهم."],engagement:["الخطوبة","ألوان ناعمة وقصّات خفيفة."],evening:["السهرة","ألوان وكريستال وحضور لافت."],lace:["الدانتيل","دانتيلنا من بعيد ومن قريب."],design:["صمّمي فستانك","القصّات والأكمام والظهر."]},
+ tiles:{wedding:["الزفاف","فساتين لليوم الأهم."],engagement:["الخطوبة","ألوان وكريستال وحضور لافت."],evening:["السهرة","فساتين كورسيه قصيرة."],lace:["الدانتيل","دانتيلنا من بعيد ومن قريب."],design:["صمّمي فستانك","القصّات والأكمام والظهر."]},
  bridesEyebrow:"عرائس أثينا",bridesTitle:"فساتين تُلبَس، لا تُعرَض فقط.",
  fabEyebrow:"الأقمشة",fabTitle:"القماش أولاً.",
  fabBody:"نختار الساتان الدوتشيس والشيفون الحريري والتول المطرز وتول الترتر بكميات صغيرة، وكل قطعة تُختار لانسدالها وانعكاس الضوء عليها وملمسها.",
@@ -64,8 +64,8 @@ ar:{
  steps:[["اختاري","احفظي رقم الفستان الذي أعجبك، فهو مكتوب على كل فستان."],["راسلينا","أرسليه لنا على واتساب مع موعد مناسبتك وأي سؤال."],["نلتقي","نردّ عليكِ شخصياً ونرتّب زيارتك لصالة العرض."]],
  pages:{
   wedding:["المجموعة","فساتين الزفاف","فساتين لليوم الأهم: دانتيل وكريستال وخطوط طويلة مدروسة."],
-  engagement:["المجموعة","فساتين الخطوبة","ألوان ناعمة وقصّات أخف لليلة الخطوبة."],
-  evening:["المجموعة","فساتين السهرة","ألوان وكريستال وحضور، من الفساتين المنفوشة إلى قطع الكورسيه القصيرة."],
+  engagement:["المجموعة","فساتين الخطوبة","ألوان وكريستال وحضور لليلة الخطوبة."],
+  evening:["المجموعة","فساتين السهرة","فساتين كورسيه قصيرة من الدانتيل، مصمّمة للسهرة."],
   lace:["أتيليه الدانتيل","الدانتيل","ثمانية أنواع من الدانتيل، من بعيد ومن قريب. اضغطي على أي نوع لتشاهديه عن قرب."],
   design:["صمّمي فستانك","صمّمي فستانك","اختاري القصّة والكمّ والظهر، ونحن نجمعها في فستان واحد."],
   appointments:["المواعيد","ابدئي برسالة.","زيارة خاصة للمعرض، بالموعد الذي يناسبك."]
@@ -126,7 +126,7 @@ function contactSec(){
 /* ---------- pages ---------- */
 function home(){
  var g=function(id){for(var i=0;i<D.gowns.length;i++)if(D.gowns[i].id===id)return D.gowns[i].img;};
- var tiles=[["wedding",g("W08")],["engagement",g("No. 30")],["evening",g("No. 28")],["lace",D.laces[0].far],["design",D.sheets.sleeve1]];
+ var tiles=[["wedding",g("W08")],["engagement",g("No. 28")],["evening",g("A01")],["lace",D.laces[0].far],["design",D.sheets.sleeve1]];
  var th=tiles.map(function(t){var x=L.tiles[t[0]];return '<a class="tile fade" href="'+HREF[t[0]]+'"><img src="'+t[1]+'" alt="'+esc(x[0])+'" loading="lazy"><div class="t"><b>'+esc(x[0])+'</b><span>'+esc(x[1])+'</span><br><em>'+esc(L.explore)+'</em></div></a>';}).join("");
  var br=D.brides.map(function(s,i){return '<figure data-i="'+i+'"><img src="'+s+'" alt="'+esc(L.bridesEyebrow)+'" loading="lazy"></figure>';}).join("");
  return '<section class="hero"><div class="ph"><img src="a-w1-563VUASV.jpg" alt="ATHENA Luxury Bridal" fetchpriority="high"></div><div class="in">'+
