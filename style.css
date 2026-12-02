@@ -202,3 +202,6 @@ body.lock{overflow:hidden}
 
 .hdr,header{border-bottom:1px solid rgba(201,162,75,.35)}
 .quote{margin-top:28px}
+
+.detail{margin:26px auto 0;max-width:420px}
+.detail img{width:100%;height:auto;display:block}

@@ -17,6 +17,7 @@ en:{
  houseQuote:"A gown should feel inevitable, as if it had always been hers.",
  colEyebrow:"The Collections",colTitle:"Three moments, one house.",explore:"Explore",
  tiles:{wedding:["Wedding","Gowns for the day itself."],engagement:["Engagement","Colour, crystal and presence."],evening:["Evening","Short corset dresses."],lace:["Lace","Our laces, near and far."],design:["Design","Silhouettes, sleeves and backs."]},
+ detEyebrow:"Inside the gown",detTitle:"The details no one sees.",detBody:"Most of our gowns carry an inner support band, stitched into the lining. No one sees it, but you feel it: the gown stays in place all night, especially when it is strapless.",
  bridesEyebrow:"ATHENA brides",bridesTitle:"Worn, not just shown.",
  fabEyebrow:"Fabrics",fabTitle:"The cloth comes first.",
  fabBody:"We source duchess satin, silk chiffon, embroidered tulle and sequin tulle in small runs, each chosen for how it falls, how it catches the light and how it feels.",
@@ -55,6 +56,7 @@ ar:{
  houseQuote:"الفستان الحقيقي يبدو وكأنه خُلق لها منذ البداية.",
  colEyebrow:"المجموعات",colTitle:"ثلاث لحظات، ودار واحدة.",explore:"اكتشفي",
  tiles:{wedding:["الزفاف","فساتين لليوم الأهم."],engagement:["الخطوبة","ألوان وكريستال وحضور لافت."],evening:["السهرة","فساتين كورسيه قصيرة."],lace:["الدانتيل","دانتيلنا من بعيد ومن قريب."],design:["صمّمي فستانك","القصّات والأكمام والظهر."]},
+ detEyebrow:"من داخل الفستان",detTitle:"تفاصيل لا يراها أحد.",detBody:"معظم فساتيننا فيها حزام داخلي مخيّط في البطانة. لا يراه أحد، لكنكِ تشعرين به: يبقى الفستان ثابتاً طوال الليلة، خصوصاً الفساتين بلا أكتاف.",
  bridesEyebrow:"عرائس أثينا",bridesTitle:"فساتين تُلبَس، لا تُعرَض فقط.",
  fabEyebrow:"الأقمشة",fabTitle:"القماش أولاً.",
  fabBody:"نختار الساتان الدوتشيس والشيفون الحريري والتول المطرز وتول الترتر بكميات صغيرة، وكل قطعة تُختار لانسدالها وانعكاس الضوء عليها وملمسها.",
@@ -141,7 +143,7 @@ function home(){
 function collection(cat){
  return phead(cat)+'<section class="sec" style="padding-top:34px"><div class="wrap"><div id="filters" class="filters" role="toolbar" aria-label="'+esc(L.silhouette)+'"></div><p class="count" id="count"></p><div class="grid" id="grid"></div>'+
   '<div class="cta" style="margin-top:40px"><a class="btn btn-line" style="color:var(--ink)" href="'+wa(L.lookbookText)+'" target="_blank" rel="noopener">'+esc(L.lookbook)+'</a></div></div></section>'+
-  (cat==="wedding"?'<section class="sec alt"><div class="wrap"><div class="center"><p class="eyebrow">'+esc(L.bridesEyebrow)+'</p><h2>'+esc(L.bridesTitle)+'</h2></div><div class="strip" id="brides">'+D.brides.map(function(s,i){return '<figure data-i="'+i+'"><img src="'+s+'" alt="'+esc(L.bridesEyebrow)+'" loading="lazy"></figure>';}).join("")+'</div></div></section>':'')+contactSec();
+  (cat==="wedding"?'<section class="sec alt"><div class="wrap"><div class="center"><p class="eyebrow">'+esc(L.bridesEyebrow)+'</p><h2>'+esc(L.bridesTitle)+'</h2></div><div class="strip" id="brides">'+D.brides.map(function(s,i){return '<figure data-i="'+i+'"><img src="'+s+'" alt="'+esc(L.bridesEyebrow)+'" loading="lazy"></figure>';}).join("")+'</div></div></section>'+'<section class="sec"><div class="wrap"><div class="center"><p class="eyebrow">'+esc(L.detEyebrow)+'</p><h2>'+esc(L.detTitle)+'</h2><p class="lead">'+esc(L.detBody)+'</p></div><figure class="detail"><img src="a-band-detail.jpg" alt="'+esc(L.detEyebrow)+'" loading="lazy"></figure></div></section>':'')+contactSec();
 }
 function lacePage(){
  var h=D.laces.map(function(l,i){return '<button class="lace" type="button" data-i="'+i+'"><div class="pair"><img src="'+l.far+'" alt="'+esc(l.title)+' · '+esc(L.far)+'" loading="lazy"><img src="'+l.close+'" alt="'+esc(l.title)+' · '+esc(L.near)+'" loading="lazy"></div><div class="cap"><div class="k">'+esc(L.laceKind)+'</div><div class="nm ltr">'+esc(l.title)+'</div><div class="sz">'+esc(L.laceSize)+'</div></div></button>';}).join("");
