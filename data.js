@@ -330,17 +330,6 @@ window.ATHENA_DATA={
    "cat": "wedding"
   },
   {
-   "id": "No. 32",
-   "img": "a-g32-ELDAQ6SN.jpg",
-   "title": "White mermaid with rose shoulders",
-   "color": "White & Ivory",
-   "styles": [
-    "Mermaid",
-    "Off-shoulder"
-   ],
-   "cat": "wedding"
-  },
-  {
    "id": "No. 33",
    "img": "a-g33-TQAJDEV3.jpg",
    "title": "Pink satin and lace gown with bow",
@@ -372,17 +361,6 @@ window.ATHENA_DATA={
     "Long sleeve"
    ],
    "cat": "engagement"
-  },
-  {
-   "id": "No. 36",
-   "img": "a-g36-RGEADCOK.jpg",
-   "title": "White mermaid with burgundy flowers",
-   "color": "White & Ivory",
-   "styles": [
-    "Mermaid",
-    "Strapless"
-   ],
-   "cat": "wedding"
   },
   {
    "id": "No. 37",
